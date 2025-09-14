@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>維多利亞花坊 Victoria</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC&family=Noto+Serif+TC:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {font-family: 'Noto Sans TC', sans-serif;}
+    h1,h2,h3,h4,h5,h6 {font-family: 'Noto Serif TC', serif;}
+  </style>
+</head>
+<body class="bg-[#FEFEFE] text-[#B07D31]">
+  <!-- nav -->
+  <nav class="sticky top-0 bg-white border-b-2 border-[#B07D31]">
+    <div class="max-w-6xl mx-auto flex items-center justify-between px-4 py-2">
+      <a href="index.html"><img src="./image/Victoria_logo.png" class="h-12"></a>
+      <ul class="hidden md:flex space-x-6 items-center">
+        <li><a href="index.html" class="text-[#503310] hover:text-[#85603F]">首頁</a></li>
+        <li class="relative group">
+          <a href="./bouquet.html" class="text-[#B07D31] hover:text-[#85603F]">花品選購</a>
+          <ul class="absolute hidden group-hover:flex bg-white/80 text-center w-60 justify-around p-3 z-10">
+            <div>
+              <li class="border-b-2 border-[#85603F] text-[#85603F] pb-1">花藝設計</li>
+              <li><a href="./bouquet.html" class="block py-1 text-[#B07D31] hover:bg-[#B07D31]/60 hover:text-white">精美花束</a></li>
+              <li><a href="#" class="block py-1 text-[#B07D31] hover:bg-[#B07D31]/60 hover:text-white">造型盆花</a></li>
+              <li><a href="#" class="block py-1 text-[#B07D31] hover:bg-[#B07D31]/60 hover:text-white">藝術花籃</a></li>
+              <li><a href="#" class="block py-1 text-[#B07D31] hover:bg-[#B07D31]/60 hover:text-white">乾燥永生</a></li>
+              <li><a href="#" class="block py-1 text-[#B07D31] hover:bg-[#B07D31]/60 hover:text-white">盆栽盆景</a></li>
+              <li><a href="#" class="block py-1 text-[#B07D31] hover:bg-[#B07D31]/60 hover:text-white">婚禮用花</a></li>
+            </div>
+            <div>
+              <li class="border-b-2 border-[#85603F] text-[#85603F] pb-1">場合選花</li>
+              <li><a href="#" class="block py-1 text-[#B07D31] hover:bg-[#B07D31]/60 hover:text-white">開幕喬遷</a></li>
+              <li><a href="#" class="block py-1 text-[#B07D31] hover:bg-[#B07D31]/60 hover:text-white">求婚告白</a></li>
+              <li><a href="#" class="block py-1 text-[#B07D31] hover:bg-[#B07D31]/60 hover:text-white">生日祝福</a></li>
+              <li><a href="#" class="block py-1 text-[#B07D31] hover:bg-[#B07D31]/60 hover:text-white">畢業花禮</a></li>
+              <li><a href="#" class="block py-1 text-[#B07D31] hover:bg-[#B07D31]/60 hover:text-white">婚宴花禮</a></li>
+              <li><a href="#" class="block py-1 text-[#B07D31] hover:bg-[#B07D31]/60 hover:text-white">追思弔唁</a></li>
+            </div>
+          </ul>
+        </li>
+        <li><a href="#" class="hover:text-[#85603F]">訂購指南</a></li>
+        <li><a href="#" class="hover:text-[#85603F]">會員專區</a></li>
+        <li><a href="#" class="hover:text-[#85603F]">聯絡我們</a></li>
+        <li><a href="#" class="hover:drop-shadow-sm"><img src="./image/icon_search.svg" alt="search"></a></li>
+        <li><a href="#" class="hover:drop-shadow-sm"><img src="./image/icon_shopping_list.svg" alt="shopping"></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- banner -->
+  <div class="w-full">
+    <img src="./image/banner_1.png" class="w-full" alt="banner">
+  </div>
+
+  <!-- main -->
+  <main class="max-w-6xl mx-auto px-4">
+    <h2 class="text-2xl font-bold text-[#85603F] border-b-2 border-[#85603F] pb-1 w-36 my-10">花品選購</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <!-- item -->
+      <div class="p-4 hover:bg-[#B07D31]/20">
+        <a href="#" class="block">
+          <img src="./image/bouquet_1.png" alt="bouquet_1" class="w-full">
+          <div class="text-center text-lg text-[#503310] py-4">向日葵花束</div>
+          <div class="flex justify-between items-center">
+            <p class="text-lg text-[#503310] m-0">$900</p>
+            <img src="./image/icon_shopping.svg" alt="buy" class="hover:drop-shadow-sm">
+          </div>
+        </a>
+      </div>
+      <div class="p-4 hover:bg-[#B07D31]/20">
+        <a href="#" class="block">
+          <img src="./image/bouquet_2.png" alt="bouquet_2" class="w-full">
+          <div class="text-center text-lg text-[#503310] py-4">康乃馨花束</div>
+          <div class="flex justify-between items-center">
+            <p class="text-lg text-[#503310] m-0">$1080</p>
+            <img src="./image/icon_shopping.svg" alt="buy" class="hover:drop-shadow-sm">
+          </div>
+        </a>
+      </div>
+      <div class="p-4 hover:bg-[#B07D31]/20">
+        <a href="#" class="block">
+          <img src="./image/bouquet_3.png" alt="bouquet_3" class="w-full">
+          <div class="text-center text-lg text-[#503310] py-4">白玫瑰花束</div>
+          <div class="flex justify-between items-center">
+            <p class="text-lg text-[#503310] m-0">$980</p>
+            <img src="./image/icon_shopping.svg" alt="buy" class="hover:drop-shadow-sm">
+          </div>
+        </a>
+      </div>
+      <div class="p-4 hover:bg-[#B07D31]/20">
+        <a href="#" class="block">
+          <img src="./image/bouquet_4.png" alt="bouquet_4" class="w-full">
+          <div class="text-center text-lg text-[#503310] py-4">熱帶花束</div>
+          <div class="flex justify-between items-center">
+            <p class="text-lg text-[#503310] m-0">$700</p>
+            <img src="./image/icon_shopping.svg" alt="buy" class="hover:drop-shadow-sm">
+          </div>
+        </a>
+      </div>
+    </div>
+    <div class="text-center my-10">
+      <a href="./bouquet.html" class="block w-36 h-9 text-lg text-[#503310] bg-[#E3D18A] shadow-md text-center mx-auto my-5 py-1 hover:bg-white hover:border-2 hover:border-[#503310] hover:shadow-none">了解更多</a>
+      <div class="w-4/5 h-0.5 rounded bg-[#85603F] mx-auto"></div>
+    </div>
+  </main>
+
+  <!-- about us -->
+  <section class="max-w-6xl mx-auto px-4 py-10">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center">
+      <img src="./image/about_us_1.png" alt="about_us" class="w-full">
+      <div class="bg-[#FFFCF0] shadow-md p-10">
+        <h2 class="text-2xl font-bold text-[#503310]">關於我們</h2>
+        <p class="text-lg text-[#503310] leading-8 my-4">
+          維多利亞致力於各式花藝設計服務，一直以來秉持著顧客至上的精神，提供多元的送禮選項，希望能以細膩的心思以及高水準設計，展現出送禮者的每一份心意。
+        </p>
+        <a href="./about_us.html" class="block w-36 h-9 text-lg text-[#503310] bg-[#E3D18A] shadow-md text-center py-1 ml-auto hover:bg-transparent hover:border-2 hover:border-[#503310] hover:shadow-none">了解更多</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer class="bg-[#85603F] flex flex-col items-center mt-5 pt-5 w-full">
+    <div class="text-lg text-white text-center mb-2 border-b-2 border-white pb-2">維多利亞花坊</div>
+    <div class="text-white flex flex-col items-center">
+      <div class="flex items-center my-2"><img src="./image/icon_tele.svg" class="mr-2">04-24755131</div>
+      <div class="flex items-center my-2"><img src="./image/icon_loca.svg" class="mr-2">台中市南屯區大墩四街293號</div>
+    </div>
+    <div class="flex space-x-4 my-4">
+      <a href="#"><img src="./image/icon_fb.svg" alt="fb" class="hover:drop-shadow-md"></a>
+      <a href="#"><img src="./image/icon_ig.svg" alt="ig" class="hover:drop-shadow-md"></a>
+      <a href="#"><img src="./image/icon_twitter.svg" alt="twitter" class="hover:drop-shadow-md"></a>
+      <a href="#"><img src="./image/icon_line.svg" alt="line" class="hover:drop-shadow-md"></a>
+    </div>
+    <p class="text-xs text-white w-full text-center bg-[#503310] py-3 m-0">Copyright © 維多利亞花坊 All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
